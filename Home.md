@@ -3,12 +3,12 @@ Dispositivo de Análisis de Fugas de Agua
 # Integrantes
  - Wilson David Cortes Gonzales
  - Juan Camilo Forero Castillo
- - Andres Felipe Martinez Roa
- - Fedor Santiago Palacios Hernandez
+ - Andrés Felipe Martínez Roa
+ - Fedor Santiago Palacios Hernández
  - Juan José Santos Pineda
- - David Valero Garzon
+ - David Valero Garzón
 # Descripción
-Conjunto de sensores conectados a un microcontrolador central (ESP32), que monitorean el caudal y presión del agua en puntos especificos de un sistema de tuberias. El ESP32 se conecta mediante wifi a Blynk, en donde analizan los datos dados por los sensores y se determina si estan dentro de los limites establecidos. Si los valores estan por debajo de lo permitido, se interpreta una posible fuga o conexión no registrada en el sistema, lo cual hará que el dispositivo de una alerta.
+Conjunto de sensores conectados a un microcontrolador central (ESP32), que monitorean el caudal y presión del agua en puntos especificos de un sistema de tuberías. El ESP32 se conecta mediante wifi a Blynk, en donde analizan los datos dados por los sensores y se determina si estan dentro de los limites establecidos. Si los valores están por debajo de lo permitido, se interpreta una posible fuga o conexión no registrada en el sistema, lo cual hará que el dispositivo de una alerta.
 # Palabras Clave
  - Perdida de Agua
  - Internet de las Cosas
@@ -17,14 +17,14 @@ Conjunto de sensores conectados a un microcontrolador central (ESP32), que monit
  - Gestión Hídrica
  - Sostenibilidad
 # Poster
-Pendiente -> ¿Como que poster :c?
+Pendiente -> ¿Cómo que poster :c?
 # Banner de Implementación del Proyecto
 En proceso. Imagen preliminar
 ![Implementación Preliminar](https://github.com/JuanJ-S/DAFA/blob/4286ab54e77f36669af2cc537cbc534acf88861a/Imagenes/Fotitos/Implementaci%C3%B3n%20-%20Premilinar.jpeg)
 # Video del Proyecto
-Explicacion de: 
-    - Problematica
-    - Solución Planteada
-    - Criterios para la toma de soluciones
-    - Funcionamiento del proyecto para el usuario
-    - Recomendaciones y Conclusiones
+Explicación de: 
+ - Problemática
+ - Solución Planteada
+ - Criterios para la toma de soluciones
+ - Funcionamiento del proyecto para el usuario
+ - Recomendaciones y Conclusiones
