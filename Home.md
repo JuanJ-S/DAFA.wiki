@@ -20,7 +20,7 @@ Conjunto de sensores conectados a un microcontrolador central (ESP32), que monit
 Pendiente -> ¿Como que poster :c?
 # Banner de Implementación del Proyecto
 En proceso. Imagen preliminar
-![Implementación Preliminar](Imagenes/Fotitos/Implementación - Premilinar.jpeg)
+![Implementación Preliminar](https://github.com/JuanJ-S/DAFA/blob/4286ab54e77f36669af2cc537cbc534acf88861a/Imagenes/Fotitos/Implementaci%C3%B3n%20-%20Premilinar.jpeg)
 # Video del Proyecto
 Explicacion de: 
     - Problematica
